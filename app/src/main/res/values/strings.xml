@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">P7 Fragments</string>
+
+    <string name="btn_historia">Historia</string>
+    <string name="btn_specs">Ficha Técnica</string>
+
+    <string name="titulo_f1">El Lado Oscuro</string>
+    <string name="subtitulo_f1">Revolución Hyper Naked</string>
+    <string name="texto_historia">
+        La MT-09 original fue un diseño japonés completamente nuevo que trajo emoción real y pura al mundo de las motocicletas. Inspiró a una nueva generación de conductores y cambió el curso de la historia.\n\n
+        Con su motor CP3 de 890 cc de alto par y su chasis de aluminio ligero, la MT-09 es la Hyper Naked definitiva. Diseñada para dominar la calle, cuenta con ayudas electrónicas sensibles a la inclinación y un diseño agresivo.
+    </string>
+
+    <string name="titulo_f2">Especificaciones</string>
+    <string name="spec_motor_t">Motor</string>
+    <string name="spec_motor_d">3 cilindros, 4 tiempos, refrigerado por líquido, DOHC, 4 válvulas</string>
+    <string name="spec_cilindrada_t">Cilindrada</string>
+    <string name="spec_cilindrada_d">890 cc</string>
+    <string name="spec_potencia_t">Potencia Máxima</string>
+    <string name="spec_potencia_d">119.0 PS a 10,000 rpm</string>
+    <string name="spec_peso_t">Peso en orden de marcha</string>
+    <string name="spec_peso_d">189 kg</string>
+</resources>
